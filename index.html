@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tezkor Narx</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101522;color:white;font-family:Arial,sans-serif;padding:20px}
+header{text-align:center;padding:25px 0}
+h1{color:#ffb52e;font-size:32px}
+p{color:#b9c1d0}
+.card{background:#1c2638;padding:20px;border-radius:16px;margin:15px 0}
+button{width:100%;padding:15px;border:0;border-radius:10px;background:#ffb52e;color:#111;font-weight:bold;font-size:16px;margin-top:12px}
+select{width:100%;padding:13px;border-radius:9px;margin-top:10px}
+</style>
+</head>
+<body>
+<header>
+<h1>⚡ TEZKOR NARX</h1>
+<p>Tezkor va qulay donat do‘koni</p>
+</header>
+
+<div class="card">
+<h2>🔥 Free Fire</h2>
+<p>Free Fire uchun donat paketini tanlang</p>
+<select id="ff">
+<option value="100">100 Diamond</option>
+<option value="310">310 Diamond</option>
+<option value="520">520 Diamond</option>
+<option value="1060">1060 Diamond</option>
+</select>
+<button onclick="buy('Free Fire',document.getElementById('ff').value)">
+Buyurtma berish
+</button>
+</div>
+
+<div class="card">
+<h2>🎮 PUBG Mobile</h2>
+<p>PUBG UC paketini tanlang</p>
+<select id="pubg">
+<option value="60">60 UC</option>
+<option value="325">325 UC</option>
+<option value="660">660 UC</option>
+<option value="1800">1800 UC</option>
+</select>
+<button onclick="buy('PUBG Mobile',document.getElementById('pubg').value)">
+Buyurtma berish
+</button>
+</div>
+
+<script>
+function buy(game, amount){
+alert("Tanlangan: "+game+"\nPaket: "+amount+"\nTo‘lov tizimi tez orada ulanadi.");
+}
+</script>
+</body>
+</html>
